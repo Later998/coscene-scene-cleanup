@@ -4,7 +4,7 @@
 
 ## 安装到 Codex
 
-先用 GitHub 账号接受本私有仓库的访问邀请，并确认能打开[技能目录](https://github.com/Later998/coscene-scene-cleanup/tree/main/skills/coscene-scene-cleanup)。在 Codex 中发送：
+仓库已公开，可直接在 Codex 中发送下面这条消息。
 
 > $skill-installer 请安装 https://github.com/Later998/coscene-scene-cleanup/tree/main/skills/coscene-scene-cleanup
 
